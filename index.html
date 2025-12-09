@@ -1,0 +1,2491 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="description" content="ניהול נקמות יומיומיות בצחוק - אפליקציה מגניבה ומצחיקה!">
+    <title>נקמה בשבילך 🔥</title>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIteR16fXntedINeR16nXkdeZ15zXlyDwn5SlIiwKICAic2hvcnRfbmFtZSI6ICLXodem157XnSIsCiAgInN0YXJ0X3VybCI6ICIuLyIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiIzBhMGEwYSIsCiAgInRoZW1lX2NvbG9yIjogIiNkNGFmMzciLAogICJkZXNjcmlwdGlvbiI6ICLXoNeZ15fXldecINeR16fXntedINeZ15XXnteZ15XXnteZ15Qg15HXpdem15fXlSIsCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwKICAiaWNvbnMiOiBbCiAgICB7CiAgICAgICJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sLCUzQ3N2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxOTInIGhlaWdodD0nMTkyJyB2aWV3Qm94PScwIDAgMTkyIDE5Mic+JTNDZGVmcz4lM0NsaW5lYXJHcmFkaWVudCBpZD0nZycgeDElM0QnMCUyNScgeTE9JzAlMjUnIHgyPScxMDAlMjUnIHkyPScxMDAlMjUnPiUzQ3N0b3Agb2Zmc2V0PScwJTI1JyBzdG9wLWNvbG9yPSclMjNkNGFmMzcnLz4lM0NzdG9wIG9mZnNldD0nMTAwJTI1JyBzdG9wLWNvbG9yPSclMjM4YjQ3ODknLz4lM0MvbGluZWFyR3JhZGllbnQ+JTNDL2RlZnM+JTNDcmVjdCB3aWR0aD0nMTkyJyBoZWlnaHQ9JzE5MicgZmlsbD0nJTIzMGEwYTBhJy8+JTNDdGV4dCB4PScxMDAlMjUnIHk9JzUwJTI1JyBmb250LXNpemU9JzgwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJz7wn5SlJTNDL3RleHQ+JTNDdGV4dCB4PScxMDAlMjUnIHk9JzgwJTI1JyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSd1cmwoJTIzZyknIGZvbnQtd2VpZ2h0PSdib2xkJz7Xodem157XnSUzQy90ZXh0PiUzQy9zdmc+IiwKICAgICAgInNpemVzIjogIjE5MngxOTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIgogICAgfSwKICAgIHsKICAgICAgInNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWwsJTNDc3ZnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zycgd2lkdGg9JzUxMicgaGVpZ2h0PSc1MTInIHZpZXdCb3g9JzAgMCA1MTIgNTEyJz4lM0NkZWZzPiUzQ2xpbmVhckdyYWRpZW50IGlkPSdnJyB4MSUzRCcwJTI1JyB5MSUzRCcwJTI1JyB4MiUzRCcxMDAlMjUnIHkyJTNEJzEwMCUyNSc+JTNDc3RvcCBvZmZzZXQ9JzAlMjUnIHN0b3AtY29sb3I9JyUyM2Q0YWYzNycvPiUzQ3N0b3Agb2Zmc2V0PScxMDAlMjUnIHN0b3AtY29sb3I9JyUyMzhiNDc4OScvPiUzQy9saW5lYXJHcmFkaWVudD4lM0MvZGVmcz4lM0NyZWN0IHdpZHRoPSc1MTInIGhlaWdodD0nNTEyJyBmaWxsPSclMjMwYTBhMGEnLz4lM0N0ZXh0IHg9JzUwJTI1JyB5PScxMDAlMjUnIGZvbnQtc2l6ZT0nMjAwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz7wn5SlJTNDL3RleHQ+JTNDdGV4dCB4PSc1MCUyNScgeT0nNzAlMjUnIGZvbnQtc2l6ZT0nNjQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3VybCglMjNnKScgZm9udC13ZWlnaHQ9J2JvbGQnPteR16fXntedINej16nXkdeZ15zXlyUzQy90ZXh0PiUzQy9zdmc+IiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIiwKICAgICAgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIgogICAgfQogIF0KfQ==">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Sans:wght@400;500;600;700&family=Bangers&family=Righteous&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- SortableJS for drag & drop -->
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+
+    <style>
+        :root {
+            --noir-bg-primary: #0a0a0a;
+            --noir-bg-secondary: #1a1a1a;
+            --noir-bg-tertiary: #2a2a2a;
+            --noir-accent: #d4af37;
+            --noir-accent-secondary: #8b4789;
+            --noir-text-primary: #f5f5f5;
+            --noir-text-secondary: #b0b0b0;
+            --noir-border: #3a3a3a;
+            --noir-font-heading: 'Playfair Display', serif;
+            --noir-font-body: 'IBM Plex Sans', sans-serif;
+
+            --comic-bg-primary: #000000;
+            --comic-bg-secondary: #1a1a1a;
+            --comic-bg-tertiary: #ffed00;
+            --comic-accent: #00ffff;
+            --comic-accent-secondary: #ff00ff;
+            --comic-text-primary: #ffffff;
+            --comic-text-secondary: #00ffff;
+            --comic-border: #00ffff;
+            --comic-font-heading: 'Bangers', cursive;
+            --comic-font-body: 'Righteous', cursive;
+
+            --pastel-bg-primary: #fff5f7;
+            --pastel-bg-secondary: #ffe5f0;
+            --pastel-bg-tertiary: #ffd5e5;
+            --pastel-accent: #ff9ec1;
+            --pastel-accent-secondary: #c5a3ff;
+            --pastel-text-primary: #4a4a4a;
+            --pastel-text-secondary: #8a8a8a;
+            --pastel-border: #ffc1d9;
+            --pastel-font-heading: 'DM Serif Display', serif;
+            --pastel-font-body: 'Inter', sans-serif;
+
+            --safe-area-inset-bottom: env(safe-area-inset-bottom);
+        }
+
+        body[data-theme="noir"] {
+            --bg-primary: var(--noir-bg-primary);
+            --bg-secondary: var(--noir-bg-secondary);
+            --bg-tertiary: var(--noir-bg-tertiary);
+            --accent: var(--noir-accent);
+            --accent-secondary: var(--noir-accent-secondary);
+            --text-primary: var(--noir-text-primary);
+            --text-secondary: var(--noir-text-secondary);
+            --border: var(--noir-border);
+            --font-heading: var(--noir-font-heading);
+            --font-body: var(--noir-font-body);
+        }
+
+        body[data-theme="comic"] {
+            --bg-primary: var(--comic-bg-primary);
+            --bg-secondary: var(--comic-bg-secondary);
+            --bg-tertiary: var(--comic-bg-tertiary);
+            --accent: var(--comic-accent);
+            --accent-secondary: var(--comic-accent-secondary);
+            --text-primary: var(--comic-text-primary);
+            --text-secondary: var(--comic-text-secondary);
+            --border: var(--comic-border);
+            --font-heading: var(--comic-font-heading);
+            --font-body: var(--comic-font-body);
+        }
+
+        body[data-theme="pastel"] {
+            --bg-primary: var(--pastel-bg-primary);
+            --bg-secondary: var(--pastel-bg-secondary);
+            --bg-tertiary: var(--pastel-bg-tertiary);
+            --accent: var(--pastel-accent);
+            --accent-secondary: var(--pastel-accent-secondary);
+            --text-primary: var(--pastel-text-primary);
+            --text-secondary: var(--pastel-text-secondary);
+            --border: var(--pastel-border);
+            --font-heading: var(--pastel-font-heading);
+            --font-body: var(--pastel-font-body);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html { height: 100%; overflow-x: hidden; }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: 16px;
+            min-height: 100%;
+            padding-bottom: calc(80px + var(--safe-area-inset-bottom));
+        }
+
+        h1, h2, h3, h4 { font-family: var(--font-heading); line-height: 1.2; }
+        h1 { font-size: 2rem; font-weight: 900; margin-bottom: 0.5rem; }
+        h2 { font-size: 1.75rem; font-weight: 700; margin-bottom: 1rem; }
+        h3 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+
+        .app-header {
+            text-align: center;
+            padding: 1.5rem 1rem;
+            background: var(--bg-secondary);
+            border-bottom: 2px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .app-header h1 { margin: 0; }
+        .app-header-subtitle { color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.25rem; }
+
+        .container { max-width: 1400px; margin: 0 auto; padding: 1rem; }
+
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg-secondary);
+            border-top: 2px solid var(--border);
+            display: flex;
+            justify-content: space-around;
+            padding: 0.5rem;
+            padding-bottom: calc(0.5rem + var(--safe-area-inset-bottom));
+            z-index: 1000;
+        }
+
+        .bottom-nav-item {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 0.5rem;
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            min-height: 60px;
+            border-radius: 10px;
+        }
+
+        .bottom-nav-item i { font-size: 1.5rem; transition: transform 0.2s; }
+        .bottom-nav-item:hover i { transform: scale(1.1); }
+        .bottom-nav-item.active { color: var(--accent); background: var(--bg-tertiary); }
+        .bottom-nav-item.active i { animation: pulse 0.5s ease-in-out; }
+
+        .desktop-sidebar { display: none; }
+
+        .panel { display: none; padding-bottom: 2rem; }
+        .panel.active { display: block; }
+
+        .kanban-board { display: flex; flex-direction: column; gap: 1rem; }
+
+        .kanban-column {
+            background: var(--bg-secondary);
+            border-radius: 15px;
+            padding: 1rem;
+            border: 2px solid var(--border);
+        }
+
+        .kanban-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .kanban-header h3 { margin: 0; font-size: 1.1rem; flex: 1; }
+
+        .kanban-count {
+            background: var(--accent);
+            color: var(--bg-primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .revenge-card {
+            background: var(--bg-tertiary);
+            border-radius: 12px;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: 2px solid var(--border);
+            cursor: pointer;
+        }
+
+        .card-category {
+            display: inline-block;
+            background: var(--accent-secondary);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .card-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-top: 0.5rem;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .card-action-btn {
+            flex: 1;
+            background: var(--bg-secondary);
+            border: 2px solid var(--border);
+            color: var(--text-primary);
+            padding: 0.75rem;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-family: var(--font-body);
+            min-height: 44px;
+        }
+
+        .form-group { margin-bottom: 1.5rem; }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .form-input, .form-textarea, .form-select {
+            width: 100%;
+            padding: 1rem;
+            background: var(--bg-tertiary);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 16px;
+            min-height: 48px;
+        }
+
+        .form-input:focus, .form-textarea:focus, .form-select:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .form-textarea { min-height: 120px; }
+
+        .btn {
+            background: var(--accent);
+            color: var(--bg-primary);
+            border: none;
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            min-height: 48px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            border: 2px solid var(--border);
+        }
+
+        .btn-danger { background: #dc3545; color: white; }
+
+        .btn-group { display: flex; gap: 0.5rem; margin-top: 1rem; }
+        .btn-group .btn { flex: 1; }
+
+        .fab {
+            position: fixed;
+            bottom: calc(90px + var(--safe-area-inset-bottom));
+            left: 1rem;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: var(--bg-primary);
+            border: none;
+            font-size: 1.75rem;
+            cursor: pointer;
+            z-index: 999;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-card {
+            background: var(--bg-secondary);
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid var(--border);
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--accent);
+            font-family: var(--font-heading);
+        }
+
+        .stat-label { color: var(--text-secondary); margin-top: 0.5rem; font-size: 0.9rem; }
+
+        .chart-container {
+            background: var(--bg-secondary);
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+            border: 2px solid var(--border);
+        }
+
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .achievement {
+            background: var(--bg-secondary);
+            padding: 1rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid var(--border);
+        }
+
+        .achievement.unlocked { border-color: var(--accent); }
+        .achievement.locked { opacity: 0.5; filter: grayscale(100%); }
+        .achievement-icon { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .achievement-name { font-weight: 600; font-size: 0.9rem; }
+        .achievement-desc { font-size: 0.75rem; color: var(--text-secondary); }
+
+        .idea-display {
+            background: var(--bg-secondary);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 2px solid var(--border);
+            margin-bottom: 1.5rem;
+            min-height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .idea-text { font-size: 1.2rem; line-height: 1.6; color: var(--accent); }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal.active { display: flex; }
+
+        .modal-content {
+            background: var(--bg-primary);
+            padding: 1.5rem;
+            border-radius: 20px;
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            border: 2px solid var(--accent);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 2rem;
+            cursor: pointer;
+            width: 44px;
+            height: 44px;
+        }
+
+        .rating-stars {
+            display: flex;
+            gap: 0.5rem;
+            font-size: 2rem;
+            justify-content: center;
+        }
+
+        .star {
+            cursor: pointer;
+            color: var(--border);
+            min-width: 44px;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .star.filled { color: #ffd700; }
+
+        .toast-container {
+            position: fixed;
+            top: 1rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3000;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            width: calc(100% - 2rem);
+            max-width: 400px;
+        }
+
+        .toast {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            padding: 1rem;
+            border-radius: 12px;
+            border: 2px solid var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .toast.success { border-color: #28a745; }
+        .toast.error { border-color: #dc3545; }
+
+        /* Search & Filter */
+        .search-filter-bar {
+            background: var(--bg-secondary);
+            padding: 1rem;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+            border: 2px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background: var(--bg-tertiary);
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 16px;
+        }
+
+        .search-input:focus { outline: none; border-color: var(--accent); }
+
+        .filter-chips {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-chip {
+            padding: 0.5rem 1rem;
+            background: var(--bg-tertiary);
+            border: 2px solid var(--border);
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-family: var(--font-body);
+            color: var(--text-secondary);
+            transition: all 0.2s;
+        }
+
+        .filter-chip.active {
+            background: var(--accent);
+            color: var(--bg-primary);
+            border-color: var(--accent);
+        }
+
+        /* Animations */
+        @keyframes slideInUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slideInRight {
+            from { transform: translateX(-30px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+
+        .revenge-card {
+            animation: slideInUp 0.3s ease-out;
+            transition: all 0.3s ease;
+        }
+
+        .revenge-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .panel.active {
+            animation: slideInRight 0.3s ease-out;
+        }
+
+        /* Timeline */
+        .timeline-container {
+            position: relative;
+            padding: 1rem 0;
+        }
+
+        .timeline-line {
+            position: absolute;
+            right: 20px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--accent), var(--accent-secondary));
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 1rem;
+            padding-right: 60px;
+            margin-bottom: 1rem;
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            border: 2px solid var(--border);
+            animation: slideInRight 0.4s ease-out;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            right: 10px;
+            top: 1.5rem;
+            width: 20px;
+            height: 20px;
+            background: var(--accent);
+            border-radius: 50%;
+            border: 3px solid var(--bg-primary);
+            z-index: 2;
+        }
+
+        .timeline-date {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content {
+            font-size: 0.95rem;
+            color: var(--text-primary);
+        }
+
+        /* Share button */
+        .share-btn {
+            background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 10px;
+            color: white;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            cursor: pointer;
+            margin-top: 0.5rem;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            justify-content: center;
+        }
+
+        /* Loading spinner */
+        .spinner {
+            border: 3px solid var(--border);
+            border-top: 3px solid var(--accent);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 2rem auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Notification badge */
+        .notification-badge {
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            background: #dc3545;
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 0.7rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Sortable ghost */
+        .sortable-ghost {
+            opacity: 0.4;
+        }
+
+        .sortable-drag {
+            opacity: 1;
+            transform: rotate(5deg);
+        }
+
+        /* Responsive improvements */
+        @media (max-width: 767px) {
+            .search-filter-bar {
+                position: sticky;
+                top: 70px;
+                z-index: 50;
+                margin-bottom: 0.5rem;
+            }
+
+            .filter-chips {
+                overflow-x: auto;
+                flex-wrap: nowrap;
+                -webkit-overflow-scrolling: touch;
+                padding-bottom: 0.5rem;
+            }
+
+            .filter-chip {
+                white-space: nowrap;
+                flex-shrink: 0;
+            }
+
+            /* Hide scrollbar but keep functionality */
+            .filter-chips::-webkit-scrollbar {
+                display: none;
+            }
+            .filter-chips {
+                scrollbar-width: none;
+            }
+
+            h1 { font-size: 1.75rem; }
+            h2 { font-size: 1.5rem; }
+        }
+
+        /* Pulse animation for new items */
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 0 0 var(--accent); }
+            50% { box-shadow: 0 0 20px 5px var(--accent); }
+            100% { box-shadow: 0 0 0 0 var(--accent); }
+        }
+
+        .revenge-card.new-item {
+            animation: slideInUp 0.3s ease-out, pulseGlow 1.5s ease-out 0.3s;
+        }
+
+        /* Enhanced buttons */
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .card-action-btn:hover {
+            background: var(--bg-tertiary);
+            transform: translateY(-2px);
+        }
+
+        .fab:hover {
+            transform: scale(1.1);
+        }
+
+        .fab:active {
+            transform: scale(0.95);
+        }
+
+        /* Smooth transitions */
+        * {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .revenge-card, .btn, .card-action-btn, .fab, .filter-chip {
+            transition: all 0.2s ease;
+        }
+
+        @media (min-width: 768px) {
+            body { padding-bottom: 0; }
+            .bottom-nav { display: none; }
+
+            .desktop-sidebar {
+                display: block;
+                position: fixed;
+                left: 0;
+                top: 0;
+                width: 250px;
+                height: 100vh;
+                background: var(--bg-secondary);
+                border-right: 2px solid var(--border);
+                padding: 2rem 0;
+                overflow-y: auto;
+                z-index: 100;
+            }
+
+            .desktop-nav-item {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                padding: 1rem 1.5rem;
+                background: none;
+                border: none;
+                color: var(--text-secondary);
+                cursor: pointer;
+                font-family: var(--font-body);
+                font-size: 1rem;
+                width: 100%;
+                text-align: right;
+                border-right: 3px solid transparent;
+            }
+
+            .desktop-nav-item:hover { background: var(--bg-tertiary); }
+            .desktop-nav-item.active { color: var(--accent); background: var(--bg-tertiary); border-right-color: var(--accent); }
+            .desktop-nav-item i { font-size: 1.25rem; width: 30px; }
+
+            .container { margin-right: 250px; padding: 2rem; }
+            .fab { bottom: 2rem; width: 70px; height: 70px; font-size: 2rem; }
+            .kanban-board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+            .stats-grid { grid-template-columns: repeat(4, 1fr); }
+            .achievements-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+    </style>
+</head>
+<body data-theme="noir">
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <header class="app-header">
+        <h1>נקמה בשבילך 🔥</h1>
+        <p class="app-header-subtitle">ניהול נקמות יומיומיות (בצחוק!)</p>
+    </header>
+
+    <nav class="desktop-sidebar">
+        <button class="desktop-nav-item active" onclick="window.APP.openPanel('board')"><i class="fas fa-columns"></i><span>לוח נקמות</span></button>
+        <button class="desktop-nav-item" onclick="window.APP.openPanel('add')"><i class="fas fa-plus"></i><span>הוסף נקמה</span></button>
+        <button class="desktop-nav-item" onclick="window.APP.openPanel('stats')"><i class="fas fa-chart-bar"></i><span>סטטיסטיקות</span></button>
+        <button class="desktop-nav-item" onclick="window.APP.openPanel('achievements')"><i class="fas fa-trophy"></i><span>הישגים</span></button>
+        <button class="desktop-nav-item" onclick="window.APP.openPanel('ideas')"><i class="fas fa-lightbulb"></i><span>רעיונות</span></button>
+        <button class="desktop-nav-item" onclick="window.APP.openPanel('timeline')"><i class="fas fa-clock"></i><span>ציר זמן</span></button>
+        <button class="desktop-nav-item" onclick="window.APP.openPanel('settings')"><i class="fas fa-cog"></i><span>הגדרות</span></button>
+    </nav>
+
+    <div class="container">
+
+        <div class="panel active" id="panel-board">
+            <div class="search-filter-bar">
+                <input type="text" id="searchInput" class="search-input" placeholder="🔍 חיפוש נקמות...">
+                <div class="filter-chips">
+                    <button class="filter-chip active" data-filter="all">הכל</button>
+                    <button class="filter-chip" data-filter="family">👨‍👩‍👧 משפחה</button>
+                    <button class="filter-chip" data-filter="work">💼 עבודה</button>
+                    <button class="filter-chip" data-filter="neighbors">🏘️ שכנים</button>
+                    <button class="filter-chip" data-filter="parking">🚗 חניות</button>
+                    <button class="filter-chip" data-filter="supermarket">🛒 סופר</button>
+                </div>
+            </div>
+            <div class="kanban-board">
+                <div class="kanban-column">
+                    <div class="kanban-header">
+                        <i class="fas fa-lightbulb" style="color: var(--accent);"></i>
+                        <h3>בתכנון</h3>
+                        <span class="kanban-count" id="countPlanning">0</span>
+                    </div>
+                    <div id="columnPlanning"></div>
+                </div>
+
+                <div class="kanban-column">
+                    <div class="kanban-header">
+                        <i class="fas fa-fire" style="color: #ffc107;"></i>
+                        <h3>בביצוע</h3>
+                        <span class="kanban-count" id="countInProgress">0</span>
+                    </div>
+                    <div id="columnInProgress"></div>
+                </div>
+
+                <div class="kanban-column">
+                    <div class="kanban-header">
+                        <i class="fas fa-check-circle" style="color: #28a745;"></i>
+                        <h3>הושלם</h3>
+                        <span class="kanban-count" id="countCompleted">0</span>
+                    </div>
+                    <div id="columnCompleted"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel" id="panel-add">
+            <h2>➕ הוסף נקמה חדשה</h2>
+            <form id="revengeForm">
+                <div class="form-group">
+                    <label class="form-label">כותרת *</label>
+                    <input type="text" id="title" class="form-input" required placeholder="למשל: השכן שהשאיר אשפה">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">על מי? *</label>
+                    <input type="text" id="target" class="form-input" required placeholder="למשל: השכן מקומה 3">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">למה? *</label>
+                    <textarea id="reason" class="form-textarea" required placeholder="תאר את הסיטואציה..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">קטגוריה *</label>
+                    <select id="category" class="form-select" required>
+                        <option value="">בחר קטגוריה</option>
+                        <option value="family">👨‍👩‍👧 משפחה</option>
+                        <option value="work">💼 עבודה</option>
+                        <option value="neighbors">🏘️ שכנים</option>
+                        <option value="parking">🚗 חניות</option>
+                        <option value="supermarket">🛒 סופר</option>
+                        <option value="other">📌 אחר</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">רמת דרמה *</label>
+                    <select id="severity" class="form-select" required>
+                        <option value="">בחר רמה</option>
+                        <option value="1">1 - קל 😊</option>
+                        <option value="2">2 - בינוני 😐</option>
+                        <option value="3">3 - גבוה 😠</option>
+                        <option value="4">4 - חמור 😡</option>
+                        <option value="5">5 - קיצוני 🤬</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">תוכנית התגובה *</label>
+                    <textarea id="plan" class="form-textarea" required placeholder="מה אתה מתכנן? (בצחוק)"></textarea>
+                </div>
+                <button type="submit" class="btn"><i class="fas fa-plus"></i> הוסף נקמה</button>
+            </form>
+        </div>
+
+        <div class="panel" id="panel-stats">
+            <h2>📊 סטטיסטיקות</h2>
+            <div class="stats-grid">
+                <div class="stat-card"><div class="stat-value" id="statTotal">0</div><div class="stat-label">סך הכל</div></div>
+                <div class="stat-card"><div class="stat-value" id="statCompleted">0</div><div class="stat-label">הושלמו</div></div>
+                <div class="stat-card"><div class="stat-value" id="statPoints">0</div><div class="stat-label">נקודות</div></div>
+                <div class="stat-card"><div class="stat-value" id="statAvgSatisfaction">-</div><div class="stat-label">⭐ שביעות רצון</div></div>
+            </div>
+            <div class="chart-container">
+                <h3>רמת נקמה כללית</h3>
+                <div style="text-align: center; margin: 1rem 0;">
+                    <div style="font-size: 3rem; font-weight: 900; color: var(--accent);" id="revengeLevel">😊</div>
+                    <div style="color: var(--text-secondary); margin-top: 0.5rem;" id="revengeLevelText">רגוע לגמרי</div>
+                </div>
+            </div>
+            <div class="chart-container"><h3>נקמות לפי קטגוריה</h3><canvas id="categoryChart"></canvas></div>
+        </div>
+
+        <div class="panel" id="panel-achievements">
+            <h2>🏆 הישגים</h2>
+            <div class="achievements-grid" id="achievementsGrid"></div>
+        </div>
+
+        <div class="panel" id="panel-ideas">
+            <h2>💡 מחולל רעיונות</h2>
+            <div class="idea-display"><p class="idea-text" id="randomIdea">לחץ על הכפתור למטה 👇</p></div>
+            <button class="btn" onclick="window.APP.generateIdea()"><i class="fas fa-dice"></i> תן לי רעיון!</button>
+            <button class="btn btn-secondary" onclick="window.APP.generateAIIdea()" style="margin-top: 0.5rem;"><i class="fas fa-robot"></i> רעיון AI מותאם אישית</button>
+        </div>
+
+        <div class="panel" id="panel-timeline">
+            <h2>📅 ציר זמן</h2>
+            <div class="timeline-container" id="timelineContainer">
+                <div class="timeline-line"></div>
+            </div>
+        </div>
+
+        <div class="panel" id="panel-settings">
+            <h2>⚙️ הגדרות</h2>
+            <div class="form-group">
+                <label class="form-label">ערכת נושא</label>
+                <div class="btn-group">
+                    <button class="btn btn-secondary" onclick="window.APP.setTheme('noir')">🎬 Noir</button>
+                    <button class="btn btn-secondary" onclick="window.APP.setTheme('comic')">💥 Comic</button>
+                    <button class="btn btn-secondary" onclick="window.APP.setTheme('pastel')">🌸 Pastel</button>
+                </div>
+                <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 0.5rem;">
+                    💡 <strong>טיפ:</strong> קיצורי מקלדת - Ctrl/Cmd+K לחיפוש, Ctrl/Cmd+N להוספה
+                </p>
+            </div>
+            <div class="form-group">
+                <h3>💾 ניהול נתונים וסנכרון</h3>
+                <div class="btn-group">
+                    <button class="btn btn-secondary" onclick="window.APP.exportData()"><i class="fas fa-download"></i> ייצוא</button>
+                    <label class="btn btn-secondary" style="margin:0;cursor:pointer;"><i class="fas fa-upload"></i> ייבוא<input type="file" id="importFile" accept=".json" style="display:none;"></label>
+                </div>
+                <button class="btn btn-secondary" onclick="window.APP.manualBackup()" style="margin-top: 0.75rem; width: 100%;"><i class="fas fa-save"></i> גבה עכשיו</button>
+                <div style="margin-top: 1rem;">
+                    <label id="autoBackupLabel" style="display: flex; align-items: center; gap: 0.75rem; cursor: pointer; padding: 0.75rem; background: var(--bg-tertiary); border-radius: 10px; border: 2px solid var(--border); transition: all 0.2s;">
+                        <input type="checkbox" id="autoBackupToggle" style="width: 20px; height: 20px; cursor: pointer;">
+                        <span style="flex: 1;">
+                            <strong>גיבוי אוטומטי</strong><br>
+                            <small style="color: var(--text-secondary);">שמירה אוטומטית כל 30 דקות</small>
+                        </span>
+                        <span id="autoBackupStatus" style="display: none; color: #28a745; font-size: 0.85rem;">
+                            <i class="fas fa-circle" style="font-size: 0.5rem; animation: pulse 2s infinite;"></i> פעיל
+                        </span>
+                    </label>
+                </div>
+                <div id="lastBackupInfo" style="margin-top: 0.5rem; padding: 0.75rem; background: var(--bg-tertiary); border-radius: 8px; font-size: 0.85rem; color: var(--text-secondary); text-align: center; display: none;">
+                    <i class="fas fa-clock"></i> גיבוי אחרון: <span id="lastBackupTime">-</span>
+                </div>
+                <div style="margin-top: 1rem; padding: 1rem; background: var(--bg-tertiary); border-radius: 10px; border: 2px solid var(--border);">
+                    <h4 style="margin-bottom: 0.75rem; font-size: 0.95rem;">⚡ סנכרון מהיר</h4>
+                    <div style="display: flex; gap: 0.5rem; margin-bottom: 0.75rem;">
+                        <button class="btn btn-secondary" onclick="window.APP.generateSyncCode()" style="flex: 1; margin: 0; font-size: 0.9rem;">
+                            <i class="fas fa-qrcode"></i> צור קוד
+                        </button>
+                        <button class="btn btn-secondary" onclick="window.APP.showSyncInput()" style="flex: 1; margin: 0; font-size: 0.9rem;">
+                            <i class="fas fa-download"></i> טען קוד
+                        </button>
+                    </div>
+                    <p style="color: var(--text-secondary); font-size: 0.8rem; line-height: 1.4; margin: 0;">
+                        💡 סנכרון פשוט: צור קוד במכשיר אחד והדבק במכשיר שני
+                    </p>
+                </div>
+                <div style="margin-top: 1rem; padding: 1rem; background: var(--bg-tertiary); border-radius: 10px; border: 2px solid var(--border);">
+                    <h4 style="margin-bottom: 0.5rem; font-size: 0.95rem;">🔄 סנכרון ידני</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.5; margin-bottom: 0.75rem;">
+                        כדי לסנכרן דרך קובץ:<br>
+                        1️⃣ לחץ "ייצוא" ושמור ב-Google Drive/Dropbox<br>
+                        2️⃣ במכשיר אחר: לחץ "ייבוא" וטען את הקובץ<br>
+                        3️⃣ הפעל "גיבוי אוטומטי" לשמירה קבועה
+                    </p>
+                </div>
+            </div>
+            <div class="form-group">
+                <h3>🏷️ ניהול קטגוריות</h3>
+                <div id="categoriesManager" style="margin-bottom: 1rem;">
+                    <div id="categoriesList" style="display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1rem;">
+                        <!-- Categories will be rendered here -->
+                    </div>
+                    <button class="btn btn-secondary" onclick="window.APP.showAddCategoryModal()" style="width: 100%; margin: 0;">
+                        <i class="fas fa-plus"></i> הוסף קטגוריה חדשה
+                    </button>
+                </div>
+            </div>
+            <div class="form-group">
+                <h3>📦 מתקדם</h3>
+                <div class="btn-group">
+                    <button class="btn btn-secondary" onclick="window.APP.printSummary()"><i class="fas fa-print"></i> הדפס</button>
+                    <button class="btn btn-secondary" onclick="window.APP.showStats()"><i class="fas fa-chart-line"></i> סטטיסטיקה</button>
+                </div>
+                <p style="color: var(--text-secondary); font-size: 0.8rem; margin-top: 0.75rem; line-height: 1.5;">
+                    📊 סה"כ נקמות: <strong id="settingsTotal">0</strong><br>
+                    ✅ הושלמו: <strong id="settingsCompleted">0</strong><br>
+                    🏆 נקודות: <strong id="settingsPoints">0</strong>
+                </p>
+            </div>
+            <div class="form-group" style="margin-top: 2rem; padding-top: 2rem; border-top: 2px solid var(--border);">
+                <p style="color: var(--text-secondary); text-align: center; line-height: 1.8; font-size: 0.9rem;">
+                    אופיין, נבנה ועוצב ע״י<br>
+                    <strong style="color: var(--accent); font-size: 1.1rem;">מתן אלקיים</strong><br>
+                    <span style="font-size: 0.85rem;">פנדה סוכנות דיגיטל</span>
+                </p>
+            </div>
+            <button class="btn btn-danger" onclick="window.APP.clearAllData()"><i class="fas fa-trash"></i> מחק הכל</button>
+        </div>
+
+    </div>
+
+    <nav class="bottom-nav">
+        <button class="bottom-nav-item active" onclick="window.APP.openPanel('board')"><i class="fas fa-columns"></i><span>לוח</span></button>
+        <button class="bottom-nav-item" onclick="window.APP.openPanel('add')"><i class="fas fa-plus"></i><span>הוסף</span></button>
+        <button class="bottom-nav-item" onclick="window.APP.openPanel('stats')"><i class="fas fa-chart-bar"></i><span>נתונים</span></button>
+        <button class="bottom-nav-item" onclick="window.APP.openPanel('achievements')"><i class="fas fa-trophy"></i><span>הישגים</span></button>
+        <button class="bottom-nav-item" onclick="window.APP.openPanel('timeline')"><i class="fas fa-clock"></i><span>זמן</span></button>
+        <button class="bottom-nav-item" onclick="window.APP.openPanel('settings')"><i class="fas fa-cog"></i><span>הגדרות</span></button>
+    </nav>
+
+    <button class="fab" onclick="window.APP.openPanel('add')"><i class="fas fa-plus"></i></button>
+
+    <div class="modal" id="detailModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>פרטי נקמה</h2>
+                <button class="modal-close" onclick="window.APP.closeModal()">&times;</button>
+            </div>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            console.log('🚀 App starting...');
+
+            // Simple IndexedDB wrapper
+            const DB = {
+                db: null,
+                init() {
+                    return new Promise((resolve) => {
+                        const request = indexedDB.open('RevengeDB', 1);
+                        request.onerror = () => {
+                            console.error('DB error');
+                            resolve(null);
+                        };
+                        request.onsuccess = () => {
+                            this.db = request.result;
+                            resolve(this.db);
+                        };
+                        request.onupgradeneeded = (e) => {
+                            const db = e.target.result;
+                            if (!db.objectStoreNames.contains('data')) {
+                                db.createObjectStore('data');
+                            }
+                        };
+                    });
+                },
+                get(key) {
+                    if (!this.db) return Promise.resolve(null);
+                    return new Promise((resolve) => {
+                        try {
+                            const tx = this.db.transaction(['data'], 'readonly');
+                            const store = tx.objectStore('data');
+                            const req = store.get(key);
+                            req.onsuccess = () => resolve(req.result);
+                            req.onerror = () => resolve(null);
+                        } catch(e) {
+                            resolve(null);
+                        }
+                    });
+                },
+                set(key, value) {
+                    if (!this.db) return Promise.resolve();
+                    return new Promise((resolve) => {
+                        try {
+                            const tx = this.db.transaction(['data'], 'readwrite');
+                            const store = tx.objectStore('data');
+                            store.put(value, key);
+                            resolve();
+                        } catch(e) {
+                            resolve();
+                        }
+                    });
+                },
+                clear() {
+                    if (!this.db) return Promise.resolve();
+                    return new Promise((resolve) => {
+                        try {
+                            const tx = this.db.transaction(['data'], 'readwrite');
+                            const store = tx.objectStore('data');
+                            store.clear();
+                            resolve();
+                        } catch(e) {
+                            resolve();
+                        }
+                    });
+                }
+            };
+
+            const APP = {
+                revenges: [],
+                achievements: [
+                    { id: 'first', name: 'התחלה חדשה', desc: 'הוסף נקמה ראשונה', icon: '🎯', unlocked: false },
+                    { id: 'five', name: 'חמש נקמות', desc: 'הוסף 5 נקמות', icon: '🔥', unlocked: false },
+                    { id: 'ten', name: 'קצב מסחרר', desc: 'הוסף 10 נקמות', icon: '💪', unlocked: false },
+                    { id: 'complete', name: 'משלים', desc: 'השלם נקמה ראשונה', icon: '✅', unlocked: false },
+                    { id: 'complete5', name: 'מומחה', desc: 'השלם 5 נקמות', icon: '⭐', unlocked: false },
+                    { id: 'perfectRating', name: 'מושלם', desc: 'דרג נקמה ב-5 כוכבים', icon: '🌟', unlocked: false },
+                    { id: 'allCategories', name: 'מגוון', desc: 'צור נקמה בכל קטגוריה', icon: '🎨', unlocked: false },
+                    { id: 'extremeDrama', name: 'דרמטי', desc: 'צור נקמה ברמה 5', icon: '🤬', unlocked: false },
+                ],
+                streak: 0,
+                points: 0,
+                chartInstance: null,
+                currentFilter: 'all',
+                searchQuery: '',
+                sortables: {},
+                autoBackupEnabled: false,
+                autoBackupInterval: null,
+                lastBackupTime: null,
+                customCategories: [],
+                defaultCategories: [
+                    { id: 'family', name: 'משפחה', emoji: '👨‍👩‍👧', isDefault: true },
+                    { id: 'work', name: 'עבודה', emoji: '💼', isDefault: true },
+                    { id: 'neighbors', name: 'שכנים', emoji: '🏘️', isDefault: true },
+                    { id: 'parking', name: 'חניות', emoji: '🚗', isDefault: true },
+                    { id: 'supermarket', name: 'סופר', emoji: '🛒', isDefault: true },
+                    { id: 'other', name: 'אחר', emoji: '📌', isDefault: true }
+                ],
+                ideas: [
+                    "שלח להם כרטיס תודה אירוני על 'העזרה' שלהם",
+                    "ארגן מסיבת 'הערכה' מפתיעה עם קהל דמיוני",
+                    "תכנן סרטון TikTok קומי על הסיטואציה",
+                    "כתוב שיר ראפ על מה שקרה (אבל אל תשלח!)",
+                    "צור meme ושתף אותו בקבוצה (בלי שמות כמובן)",
+                    "תבשל להם ארוחה 'מיוחדת' (בצחוק כמובן - אל תשרוף את המטבח)",
+                    "הקם פודקאסט על הסיטואציה (קול משונה)",
+                    "צייר קריקטורה וצלם אותה",
+                    "כתוב מכתב פתוח לעיתון (אבל שמור בגוגל דוקס)",
+                ],
+
+                async init() {
+                    console.log('📦 Initializing app...');
+                    await DB.init();
+                    await this.loadData();
+                    this.initTheme();
+                    this.attachEventListeners();
+                    this.initAutoBackup();
+                    this.initPWA();
+                    this.render();
+                    this.showWelcomeIfFirstTime();
+                    console.log('✅ App ready!');
+                },
+
+                async showWelcomeIfFirstTime() {
+                    const hasVisited = await DB.get('hasVisited');
+                    if (!hasVisited) {
+                        await DB.set('hasVisited', true);
+
+                        setTimeout(() => {
+                            const modal = document.createElement('div');
+                            modal.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:3000;display:flex;align-items:center;justify-content:center;padding:1rem;animation:fadeIn 0.3s;';
+
+                            const content = document.createElement('div');
+                            content.style.cssText = 'background:var(--bg-primary);padding:2rem;border-radius:20px;max-width:500px;width:100%;border:3px solid var(--accent);text-align:center;';
+                            content.innerHTML = `
+                                <div style="font-size:4rem;margin-bottom:1rem;">🔥</div>
+                                <h2 style="color:var(--accent);margin-bottom:1rem;font-family:var(--font-heading);">ברוכים הבאים!</h2>
+                                <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:1.5rem;">
+                                    זו אפליקציה מצחיקה לניהול "נקמות יומיומיות" בצחוק 😄<br><br>
+                                    <strong style="color:var(--text-primary);">תכונות עיקריות:</strong><br>
+                                    ✨ חיפוש וסינון מתקדם<br>
+                                    🎯 גרירה ושחרור<br>
+                                    💾 גיבוי וסנכרון אוטומטי<br>
+                                    🤖 רעיונות AI מותאמים<br>
+                                    🏆 8 הישגים לפתיחה<br>
+                                </p>
+                                <button onclick="this.closest('.fixed').remove()" class="btn" style="width:100%;margin:0;">
+                                    <i class="fas fa-rocket"></i> בואו נתחיל!
+                                </button>
+                                <p style="margin-top:1rem;font-size:0.8rem;color:var(--text-secondary);">
+                                    💡 טיפ: השתמש ב-Ctrl+K לחיפוש מהיר
+                                </p>
+                            `;
+                            modal.appendChild(content);
+                            document.body.appendChild(modal);
+                        }, 1000);
+                    }
+                },
+
+                initPWA() {
+                    // Check if app is running standalone (installed)
+                    if (window.matchMedia('(display-mode: standalone)').matches) {
+                        console.log('📱 Running as PWA');
+                    }
+
+                    // Show install prompt when available
+                    let deferredPrompt;
+                    window.addEventListener('beforeinstallprompt', (e) => {
+                        e.preventDefault();
+                        deferredPrompt = e;
+
+                        // Show install toast after 10 seconds
+                        setTimeout(() => {
+                            const toast = document.createElement('div');
+                            toast.className = 'toast';
+                            toast.style.cssText = 'background:var(--bg-secondary);color:var(--text-primary);padding:1rem;border-radius:12px;border:2px solid var(--accent);display:flex;align-items:center;gap:0.75rem;cursor:pointer;';
+                            toast.innerHTML = `
+                                <i class="fas fa-download" style="font-size:1.5rem;color:var(--accent);"></i>
+                                <div style="flex:1;">
+                                    <strong>התקן את האפליקציה</strong><br>
+                                    <small style="color:var(--text-secondary);">לחץ להתקנה במכשיר שלך</small>
+                                </div>
+                                <i class="fas fa-times" style="cursor:pointer;"></i>
+                            `;
+
+                            toast.addEventListener('click', async (event) => {
+                                if (event.target.classList.contains('fa-times')) {
+                                    toast.remove();
+                                    return;
+                                }
+
+                                if (deferredPrompt) {
+                                    deferredPrompt.prompt();
+                                    const { outcome } = await deferredPrompt.userChoice;
+                                    console.log(`PWA install: ${outcome}`);
+                                    deferredPrompt = null;
+                                    toast.remove();
+                                }
+                            });
+
+                            document.getElementById('toastContainer').appendChild(toast);
+
+                            // Auto remove after 15 seconds
+                            setTimeout(() => toast.remove(), 15000);
+                        }, 10000);
+                    });
+                },
+
+                initTheme() {
+                    // Auto dark mode support
+                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                        // User already has dark theme preference - keep current noir theme
+                        console.log('🌙 Dark mode detected');
+                    }
+
+                    // Listen for theme changes
+                    if (window.matchMedia) {
+                        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+                            console.log('Theme changed:', event.matches ? 'dark' : 'light');
+                        });
+                    }
+                },
+
+                async loadData() {
+                    try {
+                        const saved = await DB.get('revenges');
+                        if (saved) this.revenges = saved;
+
+                        const savedAch = await DB.get('achievements');
+                        if (savedAch) this.achievements = savedAch;
+
+                        const savedPoints = await DB.get('points');
+                        if (savedPoints) this.points = savedPoints;
+
+                        const autoBackup = await DB.get('autoBackupEnabled');
+                        if (autoBackup !== null) this.autoBackupEnabled = autoBackup;
+
+                        const lastBackup = await DB.get('lastBackupTime');
+                        if (lastBackup) this.lastBackupTime = lastBackup;
+
+                        const savedCategories = await DB.get('customCategories');
+                        if (savedCategories) this.customCategories = savedCategories;
+
+                        console.log('💾 Data loaded:', this.revenges.length, 'revenges');
+                    } catch(e) {
+                        console.error('Error loading data:', e);
+                    }
+                },
+
+                async saveData() {
+                    try {
+                        await DB.set('revenges', this.revenges);
+                        await DB.set('achievements', this.achievements);
+                        await DB.set('points', this.points);
+                        await DB.set('customCategories', this.customCategories);
+                        console.log('💾 Data saved');
+                    } catch(e) {
+                        console.error('Error saving:', e);
+                    }
+                },
+
+                attachEventListeners() {
+                    // Form
+                    document.getElementById('revengeForm').addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        console.log('📝 Form submitted');
+
+                        const revenge = {
+                            id: Date.now(),
+                            title: document.getElementById('title').value,
+                            target: document.getElementById('target').value,
+                            reason: document.getElementById('reason').value,
+                            category: document.getElementById('category').value,
+                            severity: document.getElementById('severity').value,
+                            plan: document.getElementById('plan').value,
+                            status: 'planning',
+                            satisfaction: 0,
+                            createdAt: new Date().toISOString()
+                        };
+
+                        this.addRevenge(revenge);
+                        e.target.reset();
+                        this.openPanel('board');
+                    });
+
+                    // Import
+                    document.getElementById('importFile').addEventListener('change', (e) => {
+                        const file = e.target.files[0];
+                        if (!file) return;
+                        const reader = new FileReader();
+                        reader.onload = (event) => {
+                            try {
+                                const data = JSON.parse(event.target.result);
+                                this.revenges = data.revenges || [];
+                                this.achievements = data.achievements || this.achievements;
+                                this.points = data.points || 0;
+                                this.saveData();
+                                this.render();
+                                this.showToast('הנתונים יובאו!', 'success');
+                            } catch(e) {
+                                this.showToast('שגיאה בייבוא', 'error');
+                            }
+                        };
+                        reader.readAsText(file);
+                    });
+
+                    // Search
+                    document.getElementById('searchInput').addEventListener('input', (e) => {
+                        this.searchQuery = e.target.value.toLowerCase();
+                        this.renderKanban();
+                    });
+
+                    // Filter chips
+                    document.querySelectorAll('.filter-chip').forEach(chip => {
+                        chip.addEventListener('click', (e) => {
+                            document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+                            e.target.classList.add('active');
+                            this.currentFilter = e.target.dataset.filter;
+                            this.renderKanban();
+                        });
+                    });
+
+                    // Keyboard shortcuts
+                    document.addEventListener('keydown', (e) => {
+                        // Escape to close modal
+                        if (e.key === 'Escape') {
+                            this.closeModal();
+                        }
+                        // Ctrl/Cmd + K to focus search
+                        if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+                            e.preventDefault();
+                            document.getElementById('searchInput').focus();
+                        }
+                        // Ctrl/Cmd + N to add new revenge
+                        if ((e.ctrlKey || e.metaKey) && e.key === 'n') {
+                            e.preventDefault();
+                            this.openPanel('add');
+                        }
+                    });
+
+                    // Auto backup toggle
+                    document.getElementById('autoBackupToggle').addEventListener('change', (e) => {
+                        this.toggleAutoBackup(e.target.checked);
+                    });
+
+                    console.log('🎯 Event listeners attached');
+                },
+
+                openPanel(panelName) {
+                    console.log('📂 Opening panel:', panelName);
+                    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+                    document.getElementById('panel-' + panelName).classList.add('active');
+
+                    // Update nav items
+                    document.querySelectorAll('.bottom-nav-item, .desktop-nav-item').forEach(b => {
+                        b.classList.remove('active');
+                        if (b.getAttribute('onclick')?.includes(`'${panelName}'`)) {
+                            b.classList.add('active');
+                        }
+                    });
+
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+                    if (panelName === 'stats') {
+                        setTimeout(() => this.renderChart(), 100);
+                    }
+                    if (panelName === 'timeline') {
+                        this.renderTimeline();
+                    }
+                    if (panelName === 'settings') {
+                        this.updateBackupUI();
+                        this.updateSettingsStats();
+                        this.renderCategoriesManager();
+                    }
+                },
+
+                getAllCategories() {
+                    return [...this.defaultCategories, ...this.customCategories];
+                },
+
+                getCategoryById(id) {
+                    const allCategories = this.getAllCategories();
+                    return allCategories.find(c => c.id === id);
+                },
+
+                updateSettingsStats() {
+                    const totalEl = document.getElementById('settingsTotal');
+                    const completedEl = document.getElementById('settingsCompleted');
+                    const pointsEl = document.getElementById('settingsPoints');
+
+                    if (totalEl) totalEl.textContent = this.revenges.length;
+                    if (completedEl) completedEl.textContent = this.revenges.filter(r => r.status === 'completed').length;
+                    if (pointsEl) pointsEl.textContent = this.points;
+                },
+
+                showStats() {
+                    this.openPanel('stats');
+                },
+
+                addRevenge(revenge) {
+                    console.log('➕ Adding revenge:', revenge.title);
+                    this.revenges.unshift(revenge);
+                    this.points += 10;
+                    this.saveData();
+                    this.checkAchievements();
+                    this.render();
+                    this.showToast('🎉 נקמה נוספה בהצלחה!', 'success');
+
+                    // Add visual effect to new card
+                    setTimeout(() => {
+                        const firstCard = document.querySelector('#columnPlanning .revenge-card');
+                        if (firstCard) {
+                            firstCard.classList.add('new-item');
+                            setTimeout(() => firstCard.classList.remove('new-item'), 2000);
+                        }
+                    }, 100);
+                },
+
+                deleteRevenge(id) {
+                    console.log('🗑️ Deleting:', id);
+                    this.revenges = this.revenges.filter(r => r.id !== id);
+                    this.saveData();
+                    this.render();
+                    this.showToast('נקמה נמחקה', 'success');
+                },
+
+                changeStatus(id, newStatus) {
+                    console.log('🔄 Changing status:', id, newStatus);
+                    const revenge = this.revenges.find(r => r.id === id);
+                    if (revenge) {
+                        revenge.status = newStatus;
+                        if (newStatus === 'completed') {
+                            this.points += 50;
+                            this.fireConfetti();
+                            this.showToast('💥 BOOM! נקמה הושלמה!', 'success');
+                        }
+                        this.saveData();
+                        this.checkAchievements();
+                        this.render();
+                    }
+                },
+
+                fireConfetti() {
+                    if (typeof confetti !== 'undefined') {
+                        confetti({
+                            particleCount: 100,
+                            spread: 70,
+                            origin: { y: 0.6 },
+                            colors: ['#d4af37', '#8b4789', '#00ffff', '#ff00ff']
+                        });
+                    }
+                },
+
+                showDetail(id) {
+                    const revenge = this.revenges.find(r => r.id === id);
+                    if (!revenge) return;
+
+                    const body = document.getElementById('modalBody');
+                    body.innerHTML = `
+                        <h3>${revenge.title}</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1rem;">על: ${revenge.target}</p>
+                        <div style="margin-bottom: 1rem;"><h4>למה?</h4><p>${revenge.reason}</p></div>
+                        <div style="margin-bottom: 1rem;"><h4>התוכנית</h4><p>${revenge.plan}</p></div>
+                        <div style="margin-bottom: 1rem;">
+                            <h4>דרג שביעות רצון</h4>
+                            <div class="rating-stars">
+                                ${[1,2,3,4,5].map(n => `
+                                    <span class="star ${revenge.satisfaction >= n ? 'filled' : ''}"
+                                          onclick="window.APP.setSatisfaction(${revenge.id}, ${n})">★</span>
+                                `).join('')}
+                            </div>
+                        </div>
+                        <button class="share-btn" onclick="window.APP.shareRevenge(${revenge.id})">
+                            <i class="fas fa-share-alt"></i> שתף (כטקסט)
+                        </button>
+                    `;
+                    document.getElementById('detailModal').classList.add('active');
+                },
+
+                shareRevenge(id) {
+                    const revenge = this.revenges.find(r => r.id === id);
+                    if (!revenge) return;
+
+                    const text = `🔥 נקמה: ${revenge.title}\n\nעל מי: ${revenge.target}\nלמה: ${revenge.reason}\n\n📝 התוכנית: ${revenge.plan}\n\n---\nנוצר באפליקציה "נקמה בשבילך"`;
+
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(text).then(() => {
+                            this.showToast('הועתק ללוח! 📋', 'success');
+                        }).catch(() => {
+                            this.fallbackCopyText(text);
+                        });
+                    } else {
+                        this.fallbackCopyText(text);
+                    }
+                },
+
+                fallbackCopyText(text) {
+                    const textarea = document.createElement('textarea');
+                    textarea.value = text;
+                    textarea.style.position = 'fixed';
+                    textarea.style.opacity = '0';
+                    document.body.appendChild(textarea);
+                    textarea.select();
+                    try {
+                        document.execCommand('copy');
+                        this.showToast('הועתק ללוח! 📋', 'success');
+                    } catch (err) {
+                        this.showToast('לא ניתן להעתיק', 'error');
+                    }
+                    document.body.removeChild(textarea);
+                },
+
+                closeModal() {
+                    document.getElementById('detailModal').classList.remove('active');
+                },
+
+                setSatisfaction(id, rating) {
+                    const revenge = this.revenges.find(r => r.id === id);
+                    if (revenge) {
+                        revenge.satisfaction = rating;
+                        this.saveData();
+                        this.render();
+                        this.closeModal();
+                        this.showToast(`דירוג: ${rating} כוכבים`, 'success');
+                    }
+                },
+
+                render() {
+                    console.log('🎨 Rendering...');
+                    this.updateFormCategories();
+                    this.updateFilterChips();
+                    this.renderKanban();
+                    this.renderStats();
+                    this.renderAchievements();
+                    this.renderTimeline();
+                },
+
+                updateFormCategories() {
+                    const select = document.getElementById('category');
+                    if (!select) return;
+
+                    const allCategories = this.getAllCategories();
+                    const currentValue = select.value;
+
+                    select.innerHTML = '<option value="">בחר קטגוריה</option>' +
+                        allCategories.map(cat => `
+                            <option value="${cat.id}">${cat.emoji} ${cat.name}</option>
+                        `).join('');
+
+                    // Restore previous value if exists
+                    if (currentValue) select.value = currentValue;
+                },
+
+                updateFilterChips() {
+                    const container = document.querySelector('.filter-chips');
+                    if (!container) return;
+
+                    const allCategories = this.getAllCategories();
+
+                    container.innerHTML = `
+                        <button class="filter-chip active" data-filter="all">הכל</button>
+                        ${allCategories.map(cat => `
+                            <button class="filter-chip" data-filter="${cat.id}">${cat.emoji} ${cat.name}</button>
+                        `).join('')}
+                    `;
+
+                    // Re-attach event listeners
+                    container.querySelectorAll('.filter-chip').forEach(chip => {
+                        chip.addEventListener('click', (e) => {
+                            container.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+                            e.target.classList.add('active');
+                            this.currentFilter = e.target.dataset.filter;
+                            this.renderKanban();
+                        });
+                    });
+
+                    // Reapply current filter
+                    if (this.currentFilter !== 'all') {
+                        const activeChip = container.querySelector(`[data-filter="${this.currentFilter}"]`);
+                        if (activeChip) {
+                            container.querySelector('[data-filter="all"]').classList.remove('active');
+                            activeChip.classList.add('active');
+                        } else {
+                            // If current filter doesn't exist anymore, reset to all
+                            this.currentFilter = 'all';
+                        }
+                    }
+                },
+
+                filterRevenges(revenges) {
+                    let filtered = revenges;
+
+                    // Apply category filter
+                    if (this.currentFilter !== 'all') {
+                        filtered = filtered.filter(r => r.category === this.currentFilter);
+                    }
+
+                    // Apply search
+                    if (this.searchQuery) {
+                        filtered = filtered.filter(r =>
+                            r.title.toLowerCase().includes(this.searchQuery) ||
+                            r.target.toLowerCase().includes(this.searchQuery) ||
+                            r.reason.toLowerCase().includes(this.searchQuery)
+                        );
+                    }
+
+                    return filtered;
+                },
+
+                renderKanban() {
+                    const planning = this.filterRevenges(this.revenges.filter(r => r.status === 'planning'));
+                    const inProgress = this.filterRevenges(this.revenges.filter(r => r.status === 'in-progress'));
+                    const completed = this.filterRevenges(this.revenges.filter(r => r.status === 'completed'));
+
+                    const renderCard = (r) => {
+                        const category = this.getCategoryById(r.category);
+                        const categoryDisplay = category ? `${category.emoji} ${category.name}` : `📌 ${r.category}`;
+
+                        return `
+                            <div class="revenge-card" onclick="window.APP.showDetail(${r.id})">
+                                <div class="card-category">${categoryDisplay}</div>
+                                <div class="card-title">${r.title}</div>
+                                <div class="card-meta">
+                                    <span><i class="fas fa-fire"></i> רמה ${r.severity}/5</span>
+                                    ${r.satisfaction ? `<span><i class="fas fa-star" style="color:gold;"></i> ${r.satisfaction}/5</span>` : ''}
+                                </div>
+                                <div class="card-actions">
+                                    ${r.status === 'planning' ? `<button class="card-action-btn" onclick="event.stopPropagation(); window.APP.changeStatus(${r.id}, 'in-progress')"><i class="fas fa-play"></i> התחל</button>` : ''}
+                                    ${r.status === 'in-progress' ? `<button class="card-action-btn" onclick="event.stopPropagation(); window.APP.changeStatus(${r.id}, 'completed')"><i class="fas fa-check"></i> סיים</button>` : ''}
+                                    <button class="card-action-btn" onclick="event.stopPropagation(); window.APP.deleteRevenge(${r.id})"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                        `;
+                    };
+
+                    document.getElementById('columnPlanning').innerHTML = planning.map(renderCard).join('');
+                    document.getElementById('columnInProgress').innerHTML = inProgress.map(renderCard).join('');
+                    document.getElementById('columnCompleted').innerHTML = completed.map(renderCard).join('');
+
+                    document.getElementById('countPlanning').textContent = planning.length;
+                    document.getElementById('countInProgress').textContent = inProgress.length;
+                    document.getElementById('countCompleted').textContent = completed.length;
+
+                    // Initialize drag & drop
+                    this.initDragAndDrop();
+                },
+
+                initDragAndDrop() {
+                    if (typeof Sortable === 'undefined') return;
+
+                    const columns = ['Planning', 'InProgress', 'Completed'];
+                    columns.forEach(col => {
+                        const el = document.getElementById('column' + col);
+                        if (el && !this.sortables[col]) {
+                            this.sortables[col] = Sortable.create(el, {
+                                group: 'kanban',
+                                animation: 150,
+                                ghostClass: 'sortable-ghost',
+                                dragClass: 'sortable-drag',
+                                onEnd: (evt) => {
+                                    const itemId = parseInt(evt.item.querySelector('[onclick*="showDetail"]').getAttribute('onclick').match(/\d+/)[0]);
+                                    const newStatus = evt.to.id.replace('column', '').toLowerCase();
+                                    const statusMap = {
+                                        'planning': 'planning',
+                                        'inprogress': 'in-progress',
+                                        'completed': 'completed'
+                                    };
+                                    this.changeStatus(itemId, statusMap[newStatus]);
+                                }
+                            });
+                        }
+                    });
+                },
+
+                renderStats() {
+                    const completed = this.revenges.filter(r => r.status === 'completed').length;
+                    document.getElementById('statTotal').textContent = this.revenges.length;
+                    document.getElementById('statCompleted').textContent = completed;
+                    document.getElementById('statStreak').textContent = this.streak;
+                    document.getElementById('statPoints').textContent = this.points;
+
+                    // Calculate average satisfaction
+                    const ratedRevenges = this.revenges.filter(r => r.satisfaction > 0);
+                    const avgSatisfaction = ratedRevenges.length > 0
+                        ? (ratedRevenges.reduce((sum, r) => sum + r.satisfaction, 0) / ratedRevenges.length).toFixed(1)
+                        : '-';
+                    document.getElementById('statAvgSatisfaction').textContent = avgSatisfaction !== '-' ? avgSatisfaction + '/5' : '-';
+
+                    // Calculate revenge level
+                    const avgSeverity = this.revenges.length > 0
+                        ? this.revenges.reduce((sum, r) => sum + parseInt(r.severity || 1), 0) / this.revenges.length
+                        : 0;
+
+                    const inProgress = this.revenges.filter(r => r.status === 'in-progress').length;
+                    const revengeScore = (avgSeverity * 10) + (inProgress * 5) + (this.revenges.length * 2);
+
+                    let level, emoji;
+                    if (revengeScore < 10) {
+                        emoji = '😊'; level = 'רגוע לגמרי';
+                    } else if (revengeScore < 30) {
+                        emoji = '😐'; level = 'קצת מתוח';
+                    } else if (revengeScore < 60) {
+                        emoji = '😠'; level = 'עצבני';
+                    } else if (revengeScore < 100) {
+                        emoji = '😡'; level = 'מאוד כועס';
+                    } else {
+                        emoji = '🤬'; level = 'רמת נקמה אדירה!';
+                    }
+
+                    const levelEl = document.getElementById('revengeLevel');
+                    const textEl = document.getElementById('revengeLevelText');
+                    if (levelEl) levelEl.textContent = emoji;
+                    if (textEl) textEl.textContent = level;
+                },
+
+                renderChart() {
+                    const ctx = document.getElementById('categoryChart');
+                    if (!ctx) return;
+
+                    if (this.chartInstance) this.chartInstance.destroy();
+
+                    const categories = {};
+                    this.revenges.forEach(r => {
+                        categories[r.category] = (categories[r.category] || 0) + 1;
+                    });
+
+                    this.chartInstance = new Chart(ctx, {
+                        type: 'doughnut',
+                        data: {
+                            labels: Object.keys(categories),
+                            datasets: [{ data: Object.values(categories), backgroundColor: ['#d4af37', '#8b4789', '#00ffff', '#ff00ff', '#ffed00', '#ff9ec1'] }]
+                        },
+                        options: { responsive: true, maintainAspectRatio: true }
+                    });
+                },
+
+                renderAchievements() {
+                    const grid = document.getElementById('achievementsGrid');
+                    grid.innerHTML = this.achievements.map(a => `
+                        <div class="achievement ${a.unlocked ? 'unlocked' : 'locked'}">
+                            <div class="achievement-icon">${a.icon}</div>
+                            <div class="achievement-name">${a.name}</div>
+                            <div class="achievement-desc">${a.desc}</div>
+                        </div>
+                    `).join('');
+                },
+
+                checkAchievements() {
+                    const total = this.revenges.length;
+                    const completed = this.revenges.filter(r => r.status === 'completed').length;
+                    const perfectRatings = this.revenges.filter(r => r.satisfaction === 5).length;
+                    const categories = new Set(this.revenges.map(r => r.category));
+                    const extremeDrama = this.revenges.filter(r => r.severity === '5').length;
+
+                    if (total >= 1 && !this.achievements.find(a => a.id === 'first').unlocked) {
+                        this.unlockAchievement('first');
+                    }
+                    if (total >= 5 && !this.achievements.find(a => a.id === 'five').unlocked) {
+                        this.unlockAchievement('five');
+                    }
+                    if (total >= 10 && !this.achievements.find(a => a.id === 'ten').unlocked) {
+                        this.unlockAchievement('ten');
+                    }
+                    if (completed >= 1 && !this.achievements.find(a => a.id === 'complete').unlocked) {
+                        this.unlockAchievement('complete');
+                    }
+                    if (completed >= 5 && !this.achievements.find(a => a.id === 'complete5').unlocked) {
+                        this.unlockAchievement('complete5');
+                    }
+                    if (perfectRatings >= 1 && !this.achievements.find(a => a.id === 'perfectRating').unlocked) {
+                        this.unlockAchievement('perfectRating');
+                    }
+                    if (categories.size >= 5 && !this.achievements.find(a => a.id === 'allCategories').unlocked) {
+                        this.unlockAchievement('allCategories');
+                    }
+                    if (extremeDrama >= 1 && !this.achievements.find(a => a.id === 'extremeDrama').unlocked) {
+                        this.unlockAchievement('extremeDrama');
+                    }
+                },
+
+                unlockAchievement(id) {
+                    const a = this.achievements.find(x => x.id === id);
+                    if (a && !a.unlocked) {
+                        a.unlocked = true;
+                        this.points += 100;
+                        this.saveData();
+                        this.fireConfetti();
+                        this.showToast(`🏆 הישג חדש: ${a.name}!`, 'success');
+                        this.renderAchievements();
+                    }
+                },
+
+                generateIdea() {
+                    const idea = this.ideas[Math.floor(Math.random() * this.ideas.length)];
+                    document.getElementById('randomIdea').textContent = idea;
+                },
+
+                async generateAIIdea() {
+                    const ideaDisplay = document.getElementById('randomIdea');
+
+                    if (!window.Poe) {
+                        this.showToast('Poe API לא זמין', 'error');
+                        return;
+                    }
+
+                    // Show loading state
+                    ideaDisplay.innerHTML = '<div class="spinner"></div>';
+
+                    try {
+                        let generatedIdea = '';
+
+                        window.Poe.registerHandler('idea-handler', (result) => {
+                            const msg = result.responses[0];
+                            if (msg.status === 'error') {
+                                ideaDisplay.textContent = 'שגיאה ביצירת הרעיון';
+                                this.showToast('שגיאה ביצירת רעיון', 'error');
+                            } else if (msg.status === 'incomplete') {
+                                generatedIdea = msg.content;
+                                ideaDisplay.textContent = generatedIdea;
+                            } else if (msg.status === 'complete') {
+                                generatedIdea = msg.content;
+                                ideaDisplay.textContent = generatedIdea;
+                            }
+                        });
+
+                        const context = this.revenges.length > 0
+                            ? `המשתמש כבר יצר ${this.revenges.length} נקמות. הנקמה האחרונה הייתה: "${this.revenges[0].title}".`
+                            : 'המשתמש עדיין לא יצר נקמות.';
+
+                        await window.Poe.sendUserMessage(
+                            `@GPT-5.1 ${context}\n\nצור רעיון יצירתי, מצחיק ולגמרי בטוח לנקמה סמלית (בצחוק!) שאפשר לעשות למישהו שעצבן אותך. הרעיון צריך להיות קל ליישום, חוקי לחלוטין, ומשעשע. תן רק את הרעיון עצמו, בעברית, במשפט אחד או שניים.`,
+                            {
+                                handler: 'idea-handler',
+                                stream: true,
+                                openChat: false
+                            }
+                        );
+                    } catch (err) {
+                        ideaDisplay.textContent = 'שגיאה בחיבור ל-AI';
+                        this.showToast('שגיאה: ' + err.message, 'error');
+                    }
+                },
+
+                renderTimeline() {
+                    const container = document.getElementById('timelineContainer');
+                    if (!container) return;
+
+                    const sortedRevenges = [...this.revenges].sort((a, b) =>
+                        new Date(b.createdAt) - new Date(a.createdAt)
+                    );
+
+                    const statusEmoji = {
+                        'planning': '💭',
+                        'in-progress': '🔥',
+                        'completed': '✅'
+                    };
+
+                    const timelineHTML = sortedRevenges.map(r => {
+                        const date = new Date(r.createdAt);
+                        const formattedDate = date.toLocaleDateString('he-IL', {
+                            year: 'numeric',
+                            month: 'short',
+                            day: 'numeric',
+                            hour: '2-digit',
+                            minute: '2-digit'
+                        });
+
+                        return `
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">${formattedDate}</div>
+                                <div class="timeline-content">
+                                    <strong>${statusEmoji[r.status]} ${r.title}</strong><br>
+                                    על: ${r.target}
+                                </div>
+                            </div>
+                        `;
+                    }).join('');
+
+                    container.innerHTML = `<div class="timeline-line"></div>${timelineHTML || '<p style="text-align:center;color:var(--text-secondary);">אין נקמות עדיין</p>'}`;
+                },
+
+                setTheme(theme) {
+                    document.body.setAttribute('data-theme', theme);
+                    this.showToast(`ערכת נושא: ${theme}`, 'success');
+                },
+
+                exportData(isAutoBackup = false) {
+                    const data = {
+                        revenges: this.revenges,
+                        achievements: this.achievements,
+                        points: this.points,
+                        exportDate: new Date().toISOString(),
+                        version: '2.0'
+                    };
+                    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    const timestamp = new Date().toLocaleString('he-IL').replace(/[/:]/g, '-');
+                    a.download = isAutoBackup ? `auto-backup-${timestamp}.json` : `revenges-${Date.now()}.json`;
+                    a.click();
+                    URL.revokeObjectURL(url);
+
+                    if (isAutoBackup) {
+                        this.lastBackupTime = new Date().toISOString();
+                        DB.set('lastBackupTime', this.lastBackupTime);
+                        this.updateBackupUI();
+                        this.showToast('💾 גיבוי אוטומטי בוצע', 'success');
+                    } else {
+                        this.showToast('הנתונים יוצאו!', 'success');
+                    }
+                },
+
+                initAutoBackup() {
+                    const toggle = document.getElementById('autoBackupToggle');
+                    if (toggle) {
+                        toggle.checked = this.autoBackupEnabled;
+                        if (this.autoBackupEnabled) {
+                            this.startAutoBackup();
+                        }
+                        this.updateBackupUI();
+                    }
+                },
+
+                toggleAutoBackup(enabled) {
+                    this.autoBackupEnabled = enabled;
+                    DB.set('autoBackupEnabled', enabled);
+
+                    if (enabled) {
+                        this.startAutoBackup();
+                        this.showToast('🔄 גיבוי אוטומטי הופעל', 'success');
+                    } else {
+                        this.stopAutoBackup();
+                        this.showToast('גיבוי אוטומטי הושבת', 'info');
+                    }
+
+                    this.updateBackupUI();
+                },
+
+                startAutoBackup() {
+                    this.stopAutoBackup(); // Clear any existing interval
+
+                    // Backup every 30 minutes (1800000 ms)
+                    this.autoBackupInterval = setInterval(() => {
+                        console.log('🔄 Running auto backup...');
+                        this.exportData(true);
+                    }, 1800000); // 30 minutes
+
+                    console.log('✅ Auto backup started (every 30 minutes)');
+                },
+
+                stopAutoBackup() {
+                    if (this.autoBackupInterval) {
+                        clearInterval(this.autoBackupInterval);
+                        this.autoBackupInterval = null;
+                        console.log('⏹️ Auto backup stopped');
+                    }
+                },
+
+                updateBackupUI() {
+                    const infoDiv = document.getElementById('lastBackupInfo');
+                    const timeSpan = document.getElementById('lastBackupTime');
+                    const statusSpan = document.getElementById('autoBackupStatus');
+                    const label = document.getElementById('autoBackupLabel');
+
+                    // Update status indicator
+                    if (statusSpan) {
+                        statusSpan.style.display = this.autoBackupEnabled ? 'block' : 'none';
+                    }
+
+                    // Highlight label when active
+                    if (label && this.autoBackupEnabled) {
+                        label.style.borderColor = 'var(--accent)';
+                        label.style.background = 'var(--bg-secondary)';
+                    } else if (label) {
+                        label.style.borderColor = 'var(--border)';
+                        label.style.background = 'var(--bg-tertiary)';
+                    }
+
+                    // Show last backup time
+                    if (this.lastBackupTime && this.autoBackupEnabled) {
+                        const backupDate = new Date(this.lastBackupTime);
+                        const formattedTime = backupDate.toLocaleString('he-IL', {
+                            day: '2-digit',
+                            month: '2-digit',
+                            year: 'numeric',
+                            hour: '2-digit',
+                            minute: '2-digit'
+                        });
+                        timeSpan.textContent = formattedTime;
+                        infoDiv.style.display = 'block';
+                    } else {
+                        infoDiv.style.display = 'none';
+                    }
+                },
+
+                manualBackup() {
+                    this.exportData(true);
+                    this.showToast('💾 גיבוי ידני הושלם!', 'success');
+                },
+
+                generateSyncCode() {
+                    const data = {
+                        revenges: this.revenges,
+                        achievements: this.achievements,
+                        points: this.points,
+                        timestamp: new Date().toISOString()
+                    };
+
+                    // Compress and encode to base64
+                    const jsonStr = JSON.stringify(data);
+                    const base64 = btoa(unescape(encodeURIComponent(jsonStr)));
+
+                    // Create modal with sync code
+                    const modal = document.createElement('div');
+                    modal.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:3000;display:flex;align-items:center;justify-content:center;padding:1rem;';
+
+                    const content = document.createElement('div');
+                    content.style.cssText = 'background:var(--bg-primary);padding:2rem;border-radius:20px;max-width:500px;width:100%;border:2px solid var(--accent);';
+                    content.innerHTML = `
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+                            <h3 style="margin:0;color:var(--text-primary);">⚡ קוד סנכרון</h3>
+                            <button onclick="this.closest('.fixed').remove()" style="background:none;border:none;color:var(--text-primary);font-size:2rem;cursor:pointer;width:44px;height:44px;">&times;</button>
+                        </div>
+                        <p style="color:var(--text-secondary);margin-bottom:1rem;line-height:1.6;">
+                            העתק את הקוד הזה והדבק אותו במכשיר אחר:
+                        </p>
+                        <textarea id="syncCodeArea" readonly style="width:100%;height:120px;padding:1rem;background:var(--bg-tertiary);border:2px solid var(--border);border-radius:12px;color:var(--accent);font-family:monospace;font-size:0.85rem;resize:none;margin-bottom:1rem;">${base64}</textarea>
+                        <button onclick="window.APP.copySyncCode()" class="btn" style="width:100%;margin:0;">
+                            <i class="fas fa-copy"></i> העתק קוד
+                        </button>
+                        <p style="color:var(--text-secondary);font-size:0.8rem;margin-top:1rem;text-align:center;">
+                            הקוד תקף ל-24 שעות
+                        </p>
+                    `;
+                    modal.appendChild(content);
+                    document.body.appendChild(modal);
+                },
+
+                copySyncCode() {
+                    const textarea = document.getElementById('syncCodeArea');
+                    textarea.select();
+                    try {
+                        document.execCommand('copy');
+                        this.showToast('📋 הקוד הועתק!', 'success');
+                    } catch (err) {
+                        this.showToast('שגיאה בהעתקה', 'error');
+                    }
+                },
+
+                showSyncInput() {
+                    const modal = document.createElement('div');
+                    modal.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:3000;display:flex;align-items:center;justify-content:center;padding:1rem;';
+
+                    const content = document.createElement('div');
+                    content.style.cssText = 'background:var(--bg-primary);padding:2rem;border-radius:20px;max-width:500px;width:100%;border:2px solid var(--accent);';
+                    content.innerHTML = `
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+                            <h3 style="margin:0;color:var(--text-primary);">📥 טען קוד סנכרון</h3>
+                            <button onclick="this.closest('.fixed').remove()" style="background:none;border:none;color:var(--text-primary);font-size:2rem;cursor:pointer;width:44px;height:44px;">&times;</button>
+                        </div>
+                        <p style="color:var(--text-secondary);margin-bottom:1rem;line-height:1.6;">
+                            הדבק כאן את ��וד הסנכרון מהמכשיר השני:
+                        </p>
+                        <textarea id="syncCodeInput" placeholder="הדבק קוד כאן..." style="width:100%;height:120px;padding:1rem;background:var(--bg-tertiary);border:2px solid var(--border);border-radius:12px;color:var(--text-primary);font-family:monospace;font-size:0.85rem;resize:none;margin-bottom:1rem;"></textarea>
+                        <button onclick="window.APP.loadFromSyncCode()" class="btn" style="width:100%;margin:0;">
+                            <i class="fas fa-download"></i> טען נתונים
+                        </button>
+                    `;
+                    modal.appendChild(content);
+                    document.body.appendChild(modal);
+
+                    // Auto focus
+                    setTimeout(() => {
+                        document.getElementById('syncCodeInput').focus();
+                    }, 100);
+                },
+
+                async loadFromSyncCode() {
+                    const input = document.getElementById('syncCodeInput');
+                    const code = input.value.trim();
+
+                    if (!code) {
+                        this.showToast('אנא הדבק קוד', 'error');
+                        return;
+                    }
+
+                    try {
+                        // Decode from base64
+                        const jsonStr = decodeURIComponent(escape(atob(code)));
+                        const data = JSON.parse(jsonStr);
+
+                        // Validate data
+                        if (!data.revenges || !Array.isArray(data.revenges)) {
+                            throw new Error('Invalid data format');
+                        }
+
+                        // Ask for confirmation
+                        const confirmed = await this.showConfirm('האם לטעון את הנתונים? הנתונים הקיימים יוחלפו.');
+                        if (!confirmed) return;
+
+                        // Load data
+                        this.revenges = data.revenges || [];
+                        this.achievements = data.achievements || this.achievements;
+                        this.points = data.points || 0;
+
+                        await this.saveData();
+                        this.render();
+
+                        // Close modal
+                        document.querySelector('.fixed').remove();
+
+                        this.showToast('✅ הנתונים נטענו בהצלחה!', 'success');
+                        this.fireConfetti();
+                    } catch (err) {
+                        console.error('Sync error:', err);
+                        this.showToast('❌ קוד לא תקין', 'error');
+                    }
+                },
+
+                printSummary() {
+                    const printWindow = window.open('', '_blank');
+                    const total = this.revenges.length;
+                    const completed = this.revenges.filter(r => r.status === 'completed').length;
+                    const inProgress = this.revenges.filter(r => r.status === 'in-progress').length;
+
+                    const html = `
+                        <!DOCTYPE html>
+                        <html dir="rtl" lang="he">
+                        <head>
+                            <meta charset="UTF-8">
+                            <title>סיכום נקמות - ${new Date().toLocaleDateString('he-IL')}</title>
+                            <style>
+                                body { font-family: Arial, sans-serif; padding: 2rem; max-width: 800px; margin: 0 auto; }
+                                h1 { color: #d4af37; border-bottom: 3px solid #d4af37; padding-bottom: 0.5rem; }
+                                .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0; }
+                                .stat { background: #f5f5f5; padding: 1rem; border-radius: 8px; text-align: center; }
+                                .stat-value { font-size: 2rem; font-weight: bold; color: #d4af37; }
+                                .stat-label { color: #666; margin-top: 0.5rem; }
+                                .revenge-item { border: 1px solid #ddd; padding: 1rem; margin: 1rem 0; border-radius: 8px; page-break-inside: avoid; }
+                                .revenge-title { font-size: 1.2rem; font-weight: bold; color: #333; margin-bottom: 0.5rem; }
+                                .revenge-meta { color: #666; font-size: 0.9rem; margin-top: 0.5rem; }
+                                @media print { .no-print { display: none; } }
+                            </style>
+                        </head>
+                        <body>
+                            <h1>🔥 סיכום נקמות</h1>
+                            <p><strong>תאריך:</strong> ${new Date().toLocaleDateString('he-IL', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+
+                            <div class="stats">
+                                <div class="stat"><div class="stat-value">${total}</div><div class="stat-label">סה"כ נקמות</div></div>
+                                <div class="stat"><div class="stat-value">${inProgress}</div><div class="stat-label">בביצוע</div></div>
+                                <div class="stat"><div class="stat-value">${completed}</div><div class="stat-label">הושלמו</div></div>
+                            </div>
+
+                            <h2>רשימת נקמות</h2>
+                            ${this.revenges.map(r => `
+                                <div class="revenge-item">
+                                    <div class="revenge-title">${r.title}</div>
+                                    <div>על: ${r.target}</div>
+                                    <div style="margin-top: 0.5rem;">סיבה: ${r.reason}</div>
+                                    <div style="margin-top: 0.5rem;">תוכנית: ${r.plan}</div>
+                                    <div class="revenge-meta">
+                                        סטטוס: ${r.status === 'planning' ? 'תכנון' : r.status === 'in-progress' ? 'ביצוע' : 'הושלם'} |
+                                        רמה: ${r.severity}/5
+                                        ${r.satisfaction ? ` | שביעות רצון: ${r.satisfaction}/5` : ''}
+                                    </div>
+                                </div>
+                            `).join('')}
+
+                            <div style="margin-top: 3rem; padding-top: 1rem; border-top: 2px solid #ddd; text-align: center; color: #666;">
+                                <p>מופק מאפליקציית "נקמה בשבילך"</p>
+                                <p>אופיין, נבנה ועוצב ע״י <strong>מתן אלקיים</strong> - פנדה סוכנות דיגיטל</p>
+                            </div>
+
+                            <div class="no-print" style="margin-top: 2rem; text-align: center;">
+                                <button onclick="window.print()" style="padding: 1rem 2rem; background: #d4af37; color: white; border: none; border-radius: 8px; cursor: pointer; font-size: 1rem;">
+                                    🖨️ הדפס
+                                </button>
+                            </div>
+                        </body>
+                        </html>
+                    `;
+
+                    printWindow.document.write(html);
+                    printWindow.document.close();
+                },
+
+                toggleArchive() {
+                    this.showToast('🚧 תכונת ארכיון בפיתוח', 'info');
+                },
+
+                renderCategoriesManager() {
+                    const container = document.getElementById('categoriesList');
+                    if (!container) return;
+
+                    const allCategories = this.getAllCategories();
+
+                    container.innerHTML = allCategories.map(cat => `
+                        <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: var(--bg-tertiary); border: 2px solid var(--border); border-radius: 10px;">
+                            <span style="font-size: 1.5rem;">${cat.emoji}</span>
+                            <span style="flex: 1; font-weight: 500;">${cat.name}</span>
+                            ${cat.isDefault ?
+                                '<span style="font-size: 0.75rem; color: var(--text-secondary); padding: 0.25rem 0.5rem; background: var(--bg-secondary); border-radius: 5px;">ברירת מחדל</span>' :
+                                `<button onclick="window.APP.editCategory('${cat.id}')" style="background: none; border: none; color: var(--accent); cursor: pointer; padding: 0.5rem; font-size: 1rem;"><i class="fas fa-edit"></i></button>
+                                 <button onclick="window.APP.deleteCategory('${cat.id}')" style="background: none; border: none; color: #dc3545; cursor: pointer; padding: 0.5rem; font-size: 1rem;"><i class="fas fa-trash"></i></button>`
+                            }
+                        </div>
+                    `).join('');
+                },
+
+                showAddCategoryModal() {
+                    const modal = document.createElement('div');
+                    modal.className = 'fixed';
+                    modal.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:3000;display:flex;align-items:center;justify-content:center;padding:1rem;';
+
+                    const content = document.createElement('div');
+                    content.style.cssText = 'background:var(--bg-primary);padding:2rem;border-radius:20px;max-width:500px;width:100%;border:2px solid var(--accent);';
+                    content.innerHTML = `
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+                            <h3 style="margin:0;color:var(--text-primary);">➕ קטגוריה חדשה</h3>
+                            <button onclick="this.closest('.fixed').remove()" style="background:none;border:none;color:var(--text-primary);font-size:2rem;cursor:pointer;width:44px;height:44px;">&times;</button>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">שם הקטגוריה</label>
+                            <input type="text" id="newCategoryName" class="form-input" placeholder="למשל: תחבורה ציבורית" style="margin-bottom: 1rem;">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">אמוג'י (אופציונלי)</label>
+                            <input type="text" id="newCategoryEmoji" class="form-input" placeholder="🚌" maxlength="2" style="margin-bottom: 1rem;">
+                            <small style="color: var(--text-secondary);">טיפ: העתק אמוג'י מהמקלדת שלך</small>
+                        </div>
+                        <button onclick="window.APP.addCategory()" class="btn" style="width:100%;margin:0;">
+                            <i class="fas fa-plus"></i> הוסף קטגוריה
+                        </button>
+                    `;
+                    modal.appendChild(content);
+                    document.body.appendChild(modal);
+
+                    setTimeout(() => document.getElementById('newCategoryName').focus(), 100);
+                },
+
+                addCategory() {
+                    const nameInput = document.getElementById('newCategoryName');
+                    const emojiInput = document.getElementById('newCategoryEmoji');
+
+                    const name = nameInput.value.trim();
+                    const emoji = emojiInput.value.trim() || '📌';
+
+                    if (!name) {
+                        this.showToast('אנא הזן שם לקטגוריה', 'error');
+                        return;
+                    }
+
+                    const id = 'custom_' + Date.now();
+                    const newCategory = {
+                        id: id,
+                        name: name,
+                        emoji: emoji,
+                        isDefault: false
+                    };
+
+                    this.customCategories.push(newCategory);
+                    this.saveData();
+                    this.renderCategoriesManager();
+                    this.updateFormCategories();
+                    this.updateFilterChips();
+
+                    document.querySelector('.fixed').remove();
+                    this.showToast('✅ קטגוריה נוספה!', 'success');
+                },
+
+                editCategory(id) {
+                    const category = this.customCategories.find(c => c.id === id);
+                    if (!category) return;
+
+                    const modal = document.createElement('div');
+                    modal.className = 'fixed';
+                    modal.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:3000;display:flex;align-items:center;justify-content:center;padding:1rem;';
+
+                    const content = document.createElement('div');
+                    content.style.cssText = 'background:var(--bg-primary);padding:2rem;border-radius:20px;max-width:500px;width:100%;border:2px solid var(--accent);';
+                    content.innerHTML = `
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+                            <h3 style="margin:0;color:var(--text-primary);">✏️ ערוך קטגוריה</h3>
+                            <button onclick="this.closest('.fixed').remove()" style="background:none;border:none;color:var(--text-primary);font-size:2rem;cursor:pointer;width:44px;height:44px;">&times;</button>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">שם הקטגוריה</label>
+                            <input type="text" id="editCategoryName" class="form-input" value="${category.name}" style="margin-bottom: 1rem;">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">אמוג'י</label>
+                            <input type="text" id="editCategoryEmoji" class="form-input" value="${category.emoji}" maxlength="2" style="margin-bottom: 1rem;">
+                        </div>
+                        <button onclick="window.APP.saveEditedCategory('${id}')" class="btn" style="width:100%;margin:0;">
+                            <i class="fas fa-save"></i> שמור שינויים
+                        </button>
+                    `;
+                    modal.appendChild(content);
+                    document.body.appendChild(modal);
+
+                    setTimeout(() => document.getElementById('editCategoryName').focus(), 100);
+                },
+
+                saveEditedCategory(id) {
+                    const nameInput = document.getElementById('editCategoryName');
+                    const emojiInput = document.getElementById('editCategoryEmoji');
+
+                    const name = nameInput.value.trim();
+                    const emoji = emojiInput.value.trim() || '📌';
+
+                    if (!name) {
+                        this.showToast('אנא הזן שם לקטגוריה', 'error');
+                        return;
+                    }
+
+                    const category = this.customCategories.find(c => c.id === id);
+                    if (category) {
+                        category.name = name;
+                        category.emoji = emoji;
+
+                        this.saveData();
+                        this.renderCategoriesManager();
+                        this.updateFormCategories();
+                        this.updateFilterChips();
+                        this.render();
+
+                        document.querySelector('.fixed').remove();
+                        this.showToast('✅ קטגוריה עודכנה!', 'success');
+                    }
+                },
+
+                async deleteCategory(id) {
+                    const revengesWithCategory = this.revenges.filter(r => r.category === id);
+
+                    if (revengesWithCategory.length > 0) {
+                        const confirmed = await this.showConfirm(`קיימות ${revengesWithCategory.length} נקמות בקטגוריה זו. האם למחוק בכל זאת? (הנקמות יועברו ל"אחר")`);
+                        if (!confirmed) return;
+
+                        // Move revenges to "other" category
+                        revengesWithCategory.forEach(r => r.category = 'other');
+                    }
+
+                    this.customCategories = this.customCategories.filter(c => c.id !== id);
+                    this.saveData();
+                    this.renderCategoriesManager();
+                    this.updateFormCategories();
+                    this.updateFilterChips();
+                    this.render();
+
+                    this.showToast('🗑️ קטגוריה נמחקה', 'success');
+                },
+
+                async clearAllData() {
+                    const confirmed = await this.showConfirm('האם אתה בטוח שברצונך למחוק הכל?');
+                    if (confirmed) {
+                        await DB.clear();
+                        this.revenges = [];
+                        this.achievements.forEach(a => a.unlocked = false);
+                        this.points = 0;
+                        this.render();
+                        this.showToast('הכל נמחק בהצלחה', 'success');
+                    }
+                },
+
+                showConfirm(message) {
+                    return new Promise((resolve) => {
+                        const modal = document.createElement('div');
+                        modal.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:3000;display:flex;align-items:center;justify-content:center;padding:1rem;';
+
+                        const content = document.createElement('div');
+                        content.style.cssText = 'background:var(--bg-primary);padding:2rem;border-radius:20px;max-width:400px;width:100%;border:2px solid var(--accent);';
+                        content.innerHTML = `
+                            <h3 style="margin-bottom:1.5rem;color:var(--text-primary);text-align:center;">${message}</h3>
+                            <div style="display:flex;gap:1rem;">
+                                <button id="confirmNo" style="flex:1;padding:1rem;background:var(--bg-secondary);border:2px solid var(--border);color:var(--text-primary);border-radius:12px;font-size:1rem;font-family:var(--font-body);cursor:pointer;min-height:48px;">ביטול</button>
+                                <button id="confirmYes" style="flex:1;padding:1rem;background:#dc3545;border:none;color:white;border-radius:12px;font-size:1rem;font-family:var(--font-body);cursor:pointer;min-height:48px;">אישור</button>
+                            </div>
+                        `;
+                        modal.appendChild(content);
+                        document.body.appendChild(modal);
+
+                        const cleanup = (result) => {
+                            modal.remove();
+                            resolve(result);
+                        };
+
+                        content.querySelector('#confirmYes').onclick = () => cleanup(true);
+                        content.querySelector('#confirmNo').onclick = () => cleanup(false);
+                        modal.onclick = (e) => { if (e.target === modal) cleanup(false); };
+                    });
+                },
+
+                showToast(message, type = 'info') {
+                    const container = document.getElementById('toastContainer');
+                    const toast = document.createElement('div');
+                    toast.className = `toast ${type}`;
+                    const icons = { success: '✅', error: '❌', info: 'ℹ️' };
+                    toast.innerHTML = `<span style="font-size:1.5rem;">${icons[type]}</span><span>${message}</span>`;
+                    container.appendChild(toast);
+                    setTimeout(() => toast.remove(), 3000);
+                }
+            };
+
+            window.APP = APP;
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', () => APP.init());
+            } else {
+                APP.init();
+            }
+        })();
+    </script>
+
+</body>
+</html>
